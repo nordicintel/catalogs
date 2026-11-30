@@ -1,6 +1,6 @@
 {
   "count": 642,
-  "generated": "2026-11-23",
+  "generated": "2026-11-30",
   "organisation": {
     "SE2021000035": {
       "department": "Justitiedepartementet",
@@ -7919,7 +7919,7 @@
         "SKV"
       ],
       "department": "Finansdepartementet",
-      "email": "registrator@skatteverket.se",
+      "email": "skatteverket@skatteverket.se",
       "established": "2003-12-17",
       "homepage": "https://www.skatteverket.se",
       "id": "SE2021005448",
@@ -15399,7 +15399,7 @@
         "kommun": "1491",
         "lan": "14"
       },
-      "email": "max.rademacher@ulricehamn.se",
+      "email": "gis@ulricehamn.se",
       "established": "1974-01-01",
       "homepage": "https://ulricehamn.se",
       "id": "SE2120001579",
