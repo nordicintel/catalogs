@@ -434,7 +434,6 @@
     "slu.se": "SE2021002817",
     "smedjebacken.se": "SE2120002205",
     "smhi.se": "SE2021000696",
-    "smtm.se": "SE2021001132",
     "socialstyrelsen.se": "SE2021000555",
     "soderhamn.se": "SE2120002353",
     "soderkoping.se": "SE2120000464",
@@ -452,6 +451,7 @@
     "statensansvarsnamnd.se": "SE2021005836",
     "statenskonstrad.se": "SE2021001033",
     "statensmedierad.se": "SE2021006396",
+    "statensmuseermtf.se": "SE2021001132",
     "statenssc.se": "SE2021006453",
     "stenungsund.se": "SE2120001298",
     "stockholm.se": "SE2120000142",
@@ -553,7 +553,7 @@
     "ydre.se": "SE2120000381",
     "ystad.se": "SE2120001181"
   },
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "name": {
     "- the swedish national courts administration": "SE2021002742",
     ". skolverket": "SE2021004185",
@@ -3318,7 +3318,6 @@
     "vilhelmina kommun": "SE2120002601",
     "vilhelmina municipality": "SE2120002601",
     "vilhelminas kommun": "SE2120002601",
-    "vimmerby": "SE2120000787",
     "vimmerby kommun": "SE2120000787",
     "vimmerby municipality": "SE2120000787",
     "vimmerbys kommun": "SE2120000787",
@@ -4825,9 +4824,9 @@
         "Statens Museer för Maritim, Transport- och Försvarshistoria"
       ],
       "department": "Kulturdepartementet",
-      "email": "registrator@smtm.se",
+      "email": "registrator@statensmuseermtf.se",
       "established": "1975-01-01",
-      "homepage": "https://www.smtm.se",
+      "homepage": "https://www.statensmuseermtf.se",
       "id": "SE2021001132",
       "identifier": {
         "dataportal": "http://dataportal.se/organisation/SE2021001132",
@@ -18636,7 +18635,6 @@
     },
     "SE2120000787": {
       "alias": [
-        "Vimmerby",
         "Vimmerbys kommun"
       ],
       "code": {

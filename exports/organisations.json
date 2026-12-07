@@ -1,6 +1,6 @@
 {
   "count": 642,
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "organisation": {
     "SE2021000035": {
       "department": "Justitiedepartementet",
@@ -1066,9 +1066,9 @@
         "Statens Museer för Maritim, Transport- och Försvarshistoria"
       ],
       "department": "Kulturdepartementet",
-      "email": "registrator@smtm.se",
+      "email": "registrator@statensmuseermtf.se",
       "established": "1975-01-01",
-      "homepage": "https://www.smtm.se",
+      "homepage": "https://www.statensmuseermtf.se",
       "id": "SE2021001132",
       "identifier": {
         "dataportal": "http://dataportal.se/organisation/SE2021001132",
@@ -12518,7 +12518,6 @@
     },
     "SE2120000787": {
       "alias": [
-        "Vimmerby",
         "Vimmerbys kommun"
       ],
       "code": {
