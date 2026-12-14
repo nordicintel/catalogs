@@ -1,6 +1,6 @@
 {
   "count": 642,
-  "generated": "2026-12-07",
+  "generated": "2026-12-14",
   "organisation": {
     "SE2021000035": {
       "department": "Justitiedepartementet",
@@ -6545,6 +6545,9 @@
       "status": "active"
     },
     "SE2021004615": {
+      "alias": [
+        "Sveriges försvarsmakt"
+      ],
       "department": "Försvarsdepartementet",
       "email": "exp-hkv@mil.se",
       "established": "1993-11-26",

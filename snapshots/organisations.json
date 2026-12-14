@@ -553,7 +553,7 @@
     "ydre.se": "SE2120000381",
     "ystad.se": "SE2120001181"
   },
-  "generated": "2026-12-07",
+  "generated": "2026-12-14",
   "name": {
     "- the swedish national courts administration": "SE2021002742",
     ". skolverket": "SE2021004185",
@@ -2832,6 +2832,7 @@
     "sveriges domstolar": "SE2021002742",
     "sveriges export- och investeringsråd": "SE2620001194",
     "sveriges författarfond": "SE2021003583",
+    "sveriges försvarsmakt": "SE2021004615",
     "sveriges geologiska undersökning": "SE2021002528",
     "sveriges geologiska undersökning (sgu)": "SE2021002528",
     "sveriges högsta domstol": "SE2021002742-HOGSTA-DOMSTOLEN",
@@ -11051,6 +11052,9 @@
       "status": "active"
     },
     "SE2021004615": {
+      "alias": [
+        "Sveriges försvarsmakt"
+      ],
       "department": "Försvarsdepartementet",
       "email": "exp-hkv@mil.se",
       "established": "1993-11-26",
