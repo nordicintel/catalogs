@@ -553,7 +553,7 @@
     "ydre.se": "SE2120000381",
     "ystad.se": "SE2120001181"
   },
-  "generated": "2026-12-14",
+  "generated": "2026-12-21",
   "name": {
     "- the swedish national courts administration": "SE2021002742",
     ". skolverket": "SE2021004185",
@@ -586,7 +586,6 @@
     "alvesta": "SE2120000639",
     "alvesta kommun": "SE2120000639",
     "alvesta municipality": "SE2120000639",
-    "alvestas kommun": "SE2120000639",
     "andra ap-fonden": "SE8572090606",
     "aneby": "SE2120000498",
     "aneby kommun": "SE2120000498",
@@ -611,7 +610,6 @@
     "arjeplog kommun": "SE2120002668",
     "arjeplog municipality": "SE2120002668",
     "arjeplogs kommun": "SE2120002668",
-    "arkdes": "SE2021003427",
     "arkdesc": "SE2021003427",
     "arkeologikonsult": "SE5563108942",
     "arkeologikonsult sverige ab": "SE5563108942",
@@ -9427,10 +9425,10 @@
     },
     "SE2021003427": {
       "alias": [
-        "ArkDes",
         "ArkDesC",
         "Arkitektur- och designcentrum",
         "Arkitekturmuseet",
+        "Statens centrum för arkitektur och design",
         "Sveriges arkitekturmuseum"
       ],
       "department": "Sveriges regering",
@@ -18119,8 +18117,7 @@
     },
     "SE2120000639": {
       "alias": [
-        "Alvesta",
-        "Alvestas kommun"
+        "Alvesta"
       ],
       "code": {
         "kommun": "0764",

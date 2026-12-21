@@ -302,6 +302,7 @@
   },
   "geo.hjartstartarregistret.se": {
     "catalogue": [
+      "nsip-se",
       "oppnadata"
     ],
     "protocol": {
@@ -1042,17 +1043,15 @@
     "protocol": {
       "atom": [
         "https://resource.sgu.se/service/atom/inspire/sgu-inspiredownload.xml",
-        "https://resource.sgu.se/service/atom/inspire/datasets/GE_SGU_Bedrock_1M.xml",
-        "https://resource.sgu.se/service/atom/inspire/datasets/GE_SGU_Geophysics.xml"
+        "https://resource.sgu.se/service/atom/inspire/datasets/GE_SGU_Borehole.xml",
+        "https://resource.sgu.se/service/atom/inspire/datasets/GE_SGU_Bedrock_1M.xml"
       ],
       "wfs_2": [
         "https://resource.sgu.se/m4eu/services/m4eu",
         "https://resource.sgu.se/service/bedrock1m_gsml_gu/wfs"
       ],
       "wms_1_3": [
-        "https://resource.sgu.se/service/wms/130/mrr",
-        "https://resource.sgu.se/service/wms/130/alder",
-        "https://resource.sgu.se/service/wms/130/kallor"
+        "https://resource.sgu.se/service/wms"
       ]
     },
     "publisher": [

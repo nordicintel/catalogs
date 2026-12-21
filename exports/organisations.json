@@ -1,6 +1,6 @@
 {
   "count": 642,
-  "generated": "2026-12-14",
+  "generated": "2026-12-21",
   "organisation": {
     "SE2021000035": {
       "department": "Justitiedepartementet",
@@ -5154,10 +5154,10 @@
     },
     "SE2021003427": {
       "alias": [
-        "ArkDes",
         "ArkDesC",
         "Arkitektur- och designcentrum",
         "Arkitekturmuseet",
+        "Statens centrum för arkitektur och design",
         "Sveriges arkitekturmuseum"
       ],
       "department": "Sveriges regering",
@@ -12001,8 +12001,7 @@
     },
     "SE2120000639": {
       "alias": [
-        "Alvesta",
-        "Alvestas kommun"
+        "Alvesta"
       ],
       "code": {
         "kommun": "0764",
