@@ -553,7 +553,7 @@
     "ydre.se": "SE2120000381",
     "ystad.se": "SE2120001181"
   },
-  "generated": "2026-12-21",
+  "generated": "2026-12-28",
   "name": {
     "- the swedish national courts administration": "SE2021002742",
     ". skolverket": "SE2021004185",
@@ -2101,7 +2101,6 @@
     "pajala": "SE2120002718",
     "pajala kommun": "SE2120002718",
     "pajala municipality": "SE2120002718",
-    "pajalas kommun": "SE2120002718",
     "partille": "SE2120001272",
     "partille kommun": "SE2120001272",
     "partille municipality": "SE2120001272",
@@ -3486,7 +3485,6 @@
     "öckerö": "SE2120001280",
     "öckerö kommun": "SE2120001280",
     "öckerö municipality": "SE2120001280",
-    "öckerös kommun": "SE2120001280",
     "ödeshög": "SE2120000373",
     "ödeshög kommun": "SE2120000373",
     "ödeshög municipality": "SE2120000373",
@@ -20423,8 +20421,7 @@
     },
     "SE2120001280": {
       "alias": [
-        "Öckerö",
-        "Öckerös kommun"
+        "Öckerö"
       ],
       "code": {
         "kommun": "1407",
@@ -25458,8 +25455,7 @@
     },
     "SE2120002718": {
       "alias": [
-        "Pajala",
-        "Pajalas kommun"
+        "Pajala"
       ],
       "code": {
         "kommun": "2521",
